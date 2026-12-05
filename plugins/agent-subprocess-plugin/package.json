@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "camunda-modeler-plugin-helpers": "^5.0.0",
-    "camunda-modeler-webpack-plugin": "^0.1.0",
+    "camunda-modeler-webpack-plugin": "^0.3.0",
     "chai": "^4.3.10",
     "copy-webpack-plugin": "^12.0.2",
     "jsdom-global": "^3.0.2",
